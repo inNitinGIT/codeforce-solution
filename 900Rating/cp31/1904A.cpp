@@ -7,8 +7,8 @@ cin>>a>>b;
 cin>>kx>>ky;
 cin>>qx>>qy;
 
-long long dx[] = {a,a,-a,-a,b,b,-b,-b};
-long long dy[]=  {b,-b,b,-b,a,a,-a,a,-a};
+long long dx[] = {a, a,-a,-a,b,b,-b,-b};
+long long dy[]=  {b,-b,b,-b,a,-a,a,-a};
 
 
 set<pair<long long , long long >>king,queen;
@@ -40,7 +40,7 @@ int main(){
 
     int t=0;
     cin>>t;
-    while(t--){
+    while(t-->0){
         solve();
     }
 
