@@ -2,16 +2,16 @@
 using namespace std;
 
 void solve(){
-int a,b,kx,ky,qx,qy;
+long long a,b,kx,ky,qx,qy;
 cin>>a>>b;
 cin>>kx>>ky;
 cin>>qx>>qy;
 
-int dx[] = {a,a,-a,-a,b,b,-b,-b};
-int dy[]=  {b,-b,b,-b,a,a-a,a,-a};
+long long dx[] = {a,a,-a,-a,b,b,-b,-b};
+long long dy[]=  {b,-b,b,-b,a,a,-a,a,-a};
 
 
-set<pair<int,int>>king,queen;
+set<pair<long long , long long >>king,queen;
 // above is equivalent to below one : 
 // set<pair<int,int>>king;
 // set<pair<int,int>>queen;
