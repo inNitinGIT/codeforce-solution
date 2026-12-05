@@ -20,7 +20,8 @@ void solve(){
     unordered_map<char,int>mp;
 
     for(auto c:s){
-        mp[c]=+1;
+      //  mp[c]=+1;// wrong 
+        mp[c]++;
     }
 
     int odd_count=0;
