@@ -7,7 +7,7 @@ cin>>a>>b;
 cin>>kx>>ky;
 cin>>qx>>qy;
 
-long long dx[] = {a, a,-a,-a,b,b,-b,-b};
+long long dx[] = {a,a,-a,-a,b,b,-b,-b};
 long long dy[]=  {b,-b,b,-b,a,-a,a,-a};
 
 
