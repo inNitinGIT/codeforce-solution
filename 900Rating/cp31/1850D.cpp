@@ -4,21 +4,18 @@ using ll = long long;
 
 void solve()
 {
-
     int n;
     ll k; // maximum difference
     cin >> n >> k;
-
     ll arr[n]{0};
     for (int i = 0; i < n; i++)
     {
         cin >> arr[i];
     }
-
-    int maxcount = 0;
+    int maxcount = 1;
+    int consecutive_count = 1;
     sort(arr, arr + n); // 10^6
-
-    int consecutive_count = 0;
+    
     for (int i = 0; i < n - 1; i++)
     {
         if (abs(arr[i] - arr[i + 1]) <= k)
@@ -27,22 +24,14 @@ void solve()
         }
         else
         {
-            consecutive_count = 0;
+            consecutive_count = 1;
         }
         maxcount = max(maxcount, consecutive_count);
     }
 
-    if (maxcount >= 1)
-    {
-        maxcount++;
-        cout<<n-maxcount<<endl;
-        return;
 
-    }
-
-    cout << maxcount << endl;
+    cout << n-maxcount << endl;
     return;
-
 }
 
 int main()

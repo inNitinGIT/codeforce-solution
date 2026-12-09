@@ -6,7 +6,8 @@ using ll = long long;
 void solve(){
   ll n;
   cin>>n;
-  ll ourlogn = log(n);
+  ll ourlogn = log2(n)+1;
+  //cout<<ourlogn<<endl;
   ll count=0;
   ll maxcount=1;
   for(int i=1;i<=ourlogn;i++){
